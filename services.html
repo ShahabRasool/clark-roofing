@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roofing Services | Clark Roofing — Commercial, Residential, Coatings & Metal Buildings</title>
+<meta name="description" content="Commercial and residential roofing, silicone roof coatings, metal buildings, ACM panels and 24/7 emergency roof repair in Central Texas.">
+<link rel="icon" href="https://www.clarkroofingtx.com/wp-content/uploads/cropped-clark-270x270.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="src/output.css">
+<link rel="stylesheet" href="src/chatbot/chatbot.css">
+</head>
+<body class="overflow-x-hidden">
+
+<div class="fixed left-0 top-0 z-[60] h-0.5 bg-gradient-to-r from-brand-400 to-brand-600" id="scrollBar" style="width:0"></div>
+<!-- Top strip -->
+<div class="relative z-50 hidden border-b border-white/10 bg-ink-950 text-xs text-steel-300 md:block">
+  <div class="container-x flex h-10 items-center justify-between">
+    <div class="flex items-center gap-6">
+      <span class="flex items-center gap-2"><svg class="h-4 w-4 text-brand-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg> 221 Cotton Drive, Waco, TX 76712</span>
+      <span class="flex items-center gap-2"><svg class="h-4 w-4 text-brand-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Mon–Fri 8am–5pm · 24/7 Emergency</span>
+    </div>
+    <div class="flex items-center gap-5">
+      <a href="mailto:info@clarkroofingtx.com" class="flex items-center gap-2 hover:text-white"><svg class="h-4 w-4 text-brand-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg> info@clarkroofingtx.com</a>
+      <a href="https://www.facebook.com/ClarkRoofingTX" target="_blank" rel="noopener" class="hover:text-white" aria-label="Facebook"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z"/></svg></a>
+    </div>
+  </div>
+</div>
+<header id="siteHeader" class="fixed inset-x-0 top-0 z-50 border-b border-transparent transition-all duration-500 md:top-10">
+  <div class="container-x flex h-20 items-center justify-between">
+    <a href="index.html" class="flex items-center" aria-label="Clark Roofing home">
+      <img src="https://www.clarkroofingtx.com/wp-content/uploads/clark-roofing-logo-x2-white.png" alt="Clark Roofing" class="h-11 w-auto bg-transparent drop-shadow-[0_4px_20px_rgba(0,0,0,.6)] sm:h-12">
+    </a>
+    <nav class="hidden items-center gap-8 lg:flex"><a href="index.html" class="nav-link">Home</a><a href="about.html" class="nav-link">About</a><a href="services.html" class="nav-link active">Services</a><a href="projects.html" class="nav-link">Projects</a><a href="contact.html" class="nav-link">Contact</a></nav>
+    <div class="flex items-center gap-3">
+      <a href="tel:+12543744477" class="hidden items-center gap-2 text-sm font-semibold text-white xl:flex">
+        <span class="relative grid h-10 w-10 place-items-center rounded-full bg-white/10"><svg class="h-4 w-4 text-brand-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5a2 2 0 0 1 2-2h3.3a1 1 0 0 1 .95.68l1.5 4.5a1 1 0 0 1-.5 1.21l-2.26 1.13a11 11 0 0 0 5.52 5.52l1.13-2.26a1 1 0 0 1 1.21-.5l4.5 1.5a1 1 0 0 1 .68.95V19a2 2 0 0 1-2 2h-1C9.72 21 3 14.28 3 6V5z"/></svg></span>(254) 374-4477</a>
+      <a href="appointment.html" class="btn-primary hidden !px-5 !py-3 sm:inline-flex"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg> Book Free Inspection</a>
+      <button id="menuBtn" class="grid h-11 w-11 place-items-center rounded-full border border-white/15 text-white lg:hidden" aria-label="Menu"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+    </div>
+  </div>
+  <div id="mobileNav" class="hidden h-[calc(100vh-5rem)] overflow-y-auto bg-ink-950/95 px-6 pb-10 backdrop-blur-xl lg:hidden">
+    <a href="index.html" class="block border-b border-white/10 py-4 font-display text-2xl font-semibold text-white">Home</a><a href="about.html" class="block border-b border-white/10 py-4 font-display text-2xl font-semibold text-white">About</a><a href="services.html" class="block border-b border-white/10 py-4 font-display text-2xl font-semibold text-brand-400">Services</a><a href="projects.html" class="block border-b border-white/10 py-4 font-display text-2xl font-semibold text-white">Projects</a><a href="contact.html" class="block border-b border-white/10 py-4 font-display text-2xl font-semibold text-white">Contact</a>
+    <a href="appointment.html" class="btn-primary mt-8 w-full"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg> Book Free Inspection</a>
+    <a href="tel:+12543744477" class="btn-ghost mt-3 w-full"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5a2 2 0 0 1 2-2h3.3a1 1 0 0 1 .95.68l1.5 4.5a1 1 0 0 1-.5 1.21l-2.26 1.13a11 11 0 0 0 5.52 5.52l1.13-2.26a1 1 0 0 1 1.21-.5l4.5 1.5a1 1 0 0 1 .68.95V19a2 2 0 0 1-2 2h-1C9.72 21 3 14.28 3 6V5z"/></svg> (254) 374-4477</a>
+  </div>
+</header>
+
+<section class="roof-edge grain relative flex min-h-[78vh] items-center justify-center overflow-hidden pb-28 pt-40 text-center">
+  <div class="absolute inset-0"><img src="https://www.clarkroofingtx.com/wp-content/uploads/clark-videos-042020-hot-fairgrounds.jpg" alt="" class="h-full w-full scale-110 object-cover animate-kenburns"></div>
+  <div class="absolute inset-0 bg-gradient-to-b from-ink-950/80 via-ink-950/70 to-ink-950"></div>
+  <div class="grid-lines absolute inset-0"></div>
+  <div class="pointer-events-none absolute inset-x-0 bottom-16 select-none text-center font-display text-[18vw] font-extrabold leading-none text-transparent opacity-20" style="-webkit-text-stroke:1px rgba(255,255,255,.5)" data-parallax="30">SERVICES</div>
+  <div class="container-x relative">
+    <nav class="reveal mb-6 flex items-center justify-center gap-2 text-xs uppercase tracking-widest text-steel-300">
+      <a href="index.html" class="hover:text-white">Home</a><span class="text-brand-400">/</span><span class="text-white">Services</span>
+    </nav>
+    <span class="eyebrow reveal">Our services</span>
+    <h1 class="reveal delay-1 mx-auto mt-6 max-w-4xl text-4xl font-extrabold leading-[1.05] sm:text-6xl lg:text-7xl">One contractor. <span class="text-gradient">Every kind of roof.</span></h1>
+    <p class="reveal delay-2 mx-auto mt-6 max-w-2xl text-lg text-steel-300">From single-family homes to distribution centers — repair, replacement, coatings and complete metal buildings.</p>
+    <div class="reveal delay-3 mt-9 flex flex-wrap justify-center gap-3">
+      <a href="appointment.html" class="btn-primary"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg> Book Free Inspection</a>
+      <a href="tel:+12543744477" class="btn-ghost"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5a2 2 0 0 1 2-2h3.3a1 1 0 0 1 .95.68l1.5 4.5a1 1 0 0 1-.5 1.21l-2.26 1.13a11 11 0 0 0 5.52 5.52l1.13-2.26a1 1 0 0 1 1.21-.5l4.5 1.5a1 1 0 0 1 .68.95V19a2 2 0 0 1-2 2h-1C9.72 21 3 14.28 3 6V5z"/></svg> (254) 374-4477</a>
+    </div>
+    <div class="reveal delay-4 mx-auto mt-12 flex max-w-3xl flex-wrap items-center justify-center gap-x-8 gap-y-3 text-sm text-steel-300">
+      <span class="flex items-center gap-2"><svg class="h-4 w-4 text-brand-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg> Licensed · Bonded · Insured</span>
+      <span class="flex items-center gap-2"><span class="flex"><svg class="h-4 w-4 text-brand-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="h-4 w-4 text-brand-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="h-4 w-4 text-brand-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="h-4 w-4 text-brand-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="h-4 w-4 text-brand-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span> 5.0 · 166 Google reviews</span>
+      <span class="flex items-center gap-2"><svg class="h-4 w-4 text-brand-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Since 1987</span>
+    </div>
+  </div>
+</section>
+
+<main>
+<div class="sticky top-20 z-30 border-b border-white/10 bg-ink-950/85 backdrop-blur md:top-[7.5rem]">
+  <div class="container-x flex gap-3 overflow-x-auto py-4 [scrollbar-width:none]"><a href="#commercial" class="shrink-0 rounded-full border border-white/15 px-5 py-2.5 text-sm font-medium text-steel-200 transition hover:border-brand-500 hover:bg-brand-500 hover:text-white">Commercial Roofing</a><a href="#residential" class="shrink-0 rounded-full border border-white/15 px-5 py-2.5 text-sm font-medium text-steel-200 transition hover:border-brand-500 hover:bg-brand-500 hover:text-white">Residential Roofing</a><a href="#coatings" class="shrink-0 rounded-full border border-white/15 px-5 py-2.5 text-sm font-medium text-steel-200 transition hover:border-brand-500 hover:bg-brand-500 hover:text-white">Silicone Roof Coatings</a><a href="#metal" class="shrink-0 rounded-full border border-white/15 px-5 py-2.5 text-sm font-medium text-steel-200 transition hover:border-brand-500 hover:bg-brand-500 hover:text-white">Pre-Engineered Metal Buildings</a><a href="#acm" class="shrink-0 rounded-full border border-white/15 px-5 py-2.5 text-sm font-medium text-steel-200 transition hover:border-brand-500 hover:bg-brand-500 hover:text-white">ACM Panel Systems</a><a href="#emergency" class="shrink-0 rounded-full border border-white/15 px-5 py-2.5 text-sm font-medium text-steel-200 transition hover:border-brand-500 hover:bg-brand-500 hover:text-white">Emergency Roof Repair</a></div>
+</div>
+
+<section id="commercial" class="scroll-mt-28 py-20 ">
+  <div class="container-x grid items-center gap-14 lg:grid-cols-2">
+    <div class="reveal from-left group relative">
+      <div class="absolute -inset-3 rounded-[2.2rem] bg-gradient-to-br from-brand-500/40 to-transparent opacity-0 blur-xl transition duration-700 group-hover:opacity-100"></div>
+      <img src="https://www.clarkroofingtx.com/wp-content/uploads/Clark-Roofing-Ichibad-Steakhouse-Waco-TX-2-scaled.jpg" alt="Commercial Roofing" class="relative aspect-[4/3] w-full rounded-[2rem] object-cover" loading="lazy">
+      <span class="absolute -bottom-6 -right-4 grid h-20 w-20 place-items-center rounded-3xl bg-brand-500 text-white shadow-2xl shadow-brand-500/40"><svg class="h-9 w-9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></svg></span>
+    </div>
+    <div>
+      <span class="font-display text-sm font-bold tracking-widest text-brand-400 reveal">01 / 06</span>
+      <h2 class="reveal delay-1 mt-3 text-4xl font-extrabold md:text-5xl">Commercial Roofing</h2>
+      <p class="reveal delay-2 mt-5 text-lg leading-relaxed text-steel-300">Retail centers, offices, churches and schools — TPO, EPDM, modified bitumen and flat-roof repair engineered for Texas heat.</p>
+      <ul class="reveal delay-3 mt-7 grid gap-3 text-steel-200 sm:grid-cols-2"><li class="flex items-center gap-3"><span class="grid h-6 w-6 place-items-center rounded-full bg-brand-500/20 text-brand-300"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Retail roofing</li><li class="flex items-center gap-3"><span class="grid h-6 w-6 place-items-center rounded-full bg-brand-500/20 text-brand-300"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Flat roof repair</li><li class="flex items-center gap-3"><span class="grid h-6 w-6 place-items-center rounded-full bg-brand-500/20 text-brand-300"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>TPO &amp; EPDM systems</li><li class="flex items-center gap-3"><span class="grid h-6 w-6 place-items-center rounded-full bg-brand-500/20 text-brand-300"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Preventative maintenance</li></ul>
+      <div class="reveal delay-4 mt-9 flex flex-wrap gap-3">
+        <a href="appointment.html?service=Commercial+Roofing" class="btn-primary"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg> Book Inspection</a>
+        <a href="tel:+12543744477" class="btn-ghost"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5a2 2 0 0 1 2-2h3.3a1 1 0 0 1 .95.68l1.5 4.5a1 1 0 0 1-.5 1.21l-2.26 1.13a11 11 0 0 0 5.52 5.52l1.13-2.26a1 1 0 0 1 1.21-.5l4.5 1.5a1 1 0 0 1 .68.95V19a2 2 0 0 1-2 2h-1C9.72 21 3 14.28 3 6V5z"/></svg> Talk to an estimator</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="residential" class="scroll-mt-28 py-20 bg-ink-900">
+  <div class="container-x grid items-center gap-14 lg:grid-cols-2">
+    <div class="reveal from-right lg:order-2 group relative">
+      <div class="absolute -inset-3 rounded-[2.2rem] bg-gradient-to-br from-brand-500/40 to-transparent opacity-0 blur-xl transition duration-700 group-hover:opacity-100"></div>
+      <img src="https://www.clarkroofingtx.com/wp-content/uploads/clark-roofing-residential-slider-00003.jpg" alt="Residential Roofing" class="relative aspect-[4/3] w-full rounded-[2rem] object-cover" loading="lazy">
+      <span class="absolute -bottom-6 -left-4 grid h-20 w-20 place-items-center rounded-3xl bg-brand-500 text-white shadow-2xl shadow-brand-500/40"><svg class="h-9 w-9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1V10.5z"/></svg></span>
+    </div>
+    <div>
+      <span class="font-display text-sm font-bold tracking-widest text-brand-400 reveal">02 / 06</span>
+      <h2 class="reveal delay-1 mt-3 text-4xl font-extrabold md:text-5xl">Residential Roofing</h2>
+      <p class="reveal delay-2 mt-5 text-lg leading-relaxed text-steel-300">Full roof replacements and repairs with GAF, Owens Corning and TAMKO shingles, metal roofing and gutters — often done in a single day.</p>
+      <ul class="reveal delay-3 mt-7 grid gap-3 text-steel-200 sm:grid-cols-2"><li class="flex items-center gap-3"><span class="grid h-6 w-6 place-items-center rounded-full bg-brand-500/20 text-brand-300"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Roof replacement</li><li class="flex items-center gap-3"><span class="grid h-6 w-6 place-items-center rounded-full bg-brand-500/20 text-brand-300"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Hail &amp; storm damage</li><li class="flex items-center gap-3"><span class="grid h-6 w-6 place-items-center rounded-full bg-brand-500/20 text-brand-300"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Insurance claim help</li><li class="flex items-center gap-3"><span class="grid h-6 w-6 place-items-center rounded-full bg-brand-500/20 text-brand-300"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Gutters, fascia &amp; soffit</li></ul>
+      <div class="reveal delay-4 mt-9 flex flex-wrap gap-3">
+        <a href="appointment.html?service=Residential+Roofing" class="btn-primary"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg> Book Inspection</a>
+        <a href="tel:+12543744477" class="btn-ghost"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5a2 2 0 0 1 2-2h3.3a1 1 0 0 1 .95.68l1.5 4.5a1 1 0 0 1-.5 1.21l-2.26 1.13a11 11 0 0 0 5.52 5.52l1.13-2.26a1 1 0 0 1 1.21-.5l4.5 1.5a1 1 0 0 1 .68.95V19a2 2 0 0 1-2 2h-1C9.72 21 3 14.28 3 6V5z"/></svg> Talk to an estimator</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="coatings" class="scroll-mt-28 py-20 ">
+  <div class="container-x grid items-center gap-14 lg:grid-cols-2">
+    <div class="reveal from-left group relative">
+      <div class="absolute -inset-3 rounded-[2.2rem] bg-gradient-to-br from-brand-500/40 to-transparent opacity-0 blur-xl transition duration-700 group-hover:opacity-100"></div>
+      <img src="https://www.clarkroofingtx.com/wp-content/uploads/clark-projects-May-2020-com02.jpg" alt="Silicone Roof Coatings" class="relative aspect-[4/3] w-full rounded-[2rem] object-cover" loading="lazy">
+      <span class="absolute -bottom-6 -right-4 grid h-20 w-20 place-items-center rounded-3xl bg-brand-500 text-white shadow-2xl shadow-brand-500/40"><svg class="h-9 w-9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.7s7 7.6 7 12.3a7 7 0 0 1-14 0c0-4.7 7-12.3 7-12.3z"/></svg></span>
+    </div>
+    <div>
+      <span class="font-display text-sm font-bold tracking-widest text-brand-400 reveal">03 / 06</span>
+      <h2 class="reveal delay-1 mt-3 text-4xl font-extrabold md:text-5xl">Silicone Roof Coatings</h2>
+      <p class="reveal delay-2 mt-5 text-lg leading-relaxed text-steel-300">Extend the life of an existing commercial roof with a seamless, reflective silicone coating that cuts cooling costs and stops leaks.</p>
+      <ul class="reveal delay-3 mt-7 grid gap-3 text-steel-200 sm:grid-cols-2"><li class="flex items-center gap-3"><span class="grid h-6 w-6 place-items-center rounded-full bg-brand-500/20 text-brand-300"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Seamless waterproofing</li><li class="flex items-center gap-3"><span class="grid h-6 w-6 place-items-center rounded-full bg-brand-500/20 text-brand-300"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Energy savings</li><li class="flex items-center gap-3"><span class="grid h-6 w-6 place-items-center rounded-full bg-brand-500/20 text-brand-300"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>No tear-off required</li><li class="flex items-center gap-3"><span class="grid h-6 w-6 place-items-center rounded-full bg-brand-500/20 text-brand-300"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Warranty options</li></ul>
+      <div class="reveal delay-4 mt-9 flex flex-wrap gap-3">
+        <a href="appointment.html?service=Silicone+Roof+Coatings" class="btn-primary"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg> Book Inspection</a>
+        <a href="tel:+12543744477" class="btn-ghost"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5a2 2 0 0 1 2-2h3.3a1 1 0 0 1 .95.68l1.5 4.5a1 1 0 0 1-.5 1.21l-2.26 1.13a11 11 0 0 0 5.52 5.52l1.13-2.26a1 1 0 0 1 1.21-.5l4.5 1.5a1 1 0 0 1 .68.95V19a2 2 0 0 1-2 2h-1C9.72 21 3 14.28 3 6V5z"/></svg> Talk to an estimator</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="metal" class="scroll-mt-28 py-20 bg-ink-900">
+  <div class="container-x grid items-center gap-14 lg:grid-cols-2">
+    <div class="reveal from-right lg:order-2 group relative">
+      <div class="absolute -inset-3 rounded-[2.2rem] bg-gradient-to-br from-brand-500/40 to-transparent opacity-0 blur-xl transition duration-700 group-hover:opacity-100"></div>
+      <img src="https://www.clarkroofingtx.com/wp-content/uploads/Metal-Roof-Waco-Medical-Building-Clark-Roofing-8-scaled.jpg" alt="Pre-Engineered Metal Buildings" class="relative aspect-[4/3] w-full rounded-[2rem] object-cover" loading="lazy">
+      <span class="absolute -bottom-6 -left-4 grid h-20 w-20 place-items-center rounded-3xl bg-brand-500 text-white shadow-2xl shadow-brand-500/40"><svg class="h-9 w-9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20V9l6 4V9l6 4V5h8v15H2z"/><path d="M6 17h.01M10 17h.01M14 17h.01M18 17h.01"/></svg></span>
+    </div>
+    <div>
+      <span class="font-display text-sm font-bold tracking-widest text-brand-400 reveal">04 / 06</span>
+      <h2 class="reveal delay-1 mt-3 text-4xl font-extrabold md:text-5xl">Pre-Engineered Metal Buildings</h2>
+      <p class="reveal delay-2 mt-5 text-lg leading-relaxed text-steel-300">Barndominiums, storage buildings and steel structures designed, supplied and built by a Waco steel building contractor.</p>
+      <ul class="reveal delay-3 mt-7 grid gap-3 text-steel-200 sm:grid-cols-2"><li class="flex items-center gap-3"><span class="grid h-6 w-6 place-items-center rounded-full bg-brand-500/20 text-brand-300"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Barndominiums</li><li class="flex items-center gap-3"><span class="grid h-6 w-6 place-items-center rounded-full bg-brand-500/20 text-brand-300"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Storage buildings</li><li class="flex items-center gap-3"><span class="grid h-6 w-6 place-items-center rounded-full bg-brand-500/20 text-brand-300"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Steel building contractors</li><li class="flex items-center gap-3"><span class="grid h-6 w-6 place-items-center rounded-full bg-brand-500/20 text-brand-300"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Metal roofing</li></ul>
+      <div class="reveal delay-4 mt-9 flex flex-wrap gap-3">
+        <a href="appointment.html?service=Pre-Engineered+Metal+Buildings" class="btn-primary"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg> Book Inspection</a>
+        <a href="tel:+12543744477" class="btn-ghost"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5a2 2 0 0 1 2-2h3.3a1 1 0 0 1 .95.68l1.5 4.5a1 1 0 0 1-.5 1.21l-2.26 1.13a11 11 0 0 0 5.52 5.52l1.13-2.26a1 1 0 0 1 1.21-.5l4.5 1.5a1 1 0 0 1 .68.95V19a2 2 0 0 1-2 2h-1C9.72 21 3 14.28 3 6V5z"/></svg> Talk to an estimator</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="acm" class="scroll-mt-28 py-20 ">
+  <div class="container-x grid items-center gap-14 lg:grid-cols-2">
+    <div class="reveal from-left group relative">
+      <div class="absolute -inset-3 rounded-[2.2rem] bg-gradient-to-br from-brand-500/40 to-transparent opacity-0 blur-xl transition duration-700 group-hover:opacity-100"></div>
+      <img src="https://www.clarkroofingtx.com/wp-content/uploads/Untitled-design-48.png" alt="ACM Panel Systems" class="relative aspect-[4/3] w-full rounded-[2rem] object-cover" loading="lazy">
+      <span class="absolute -bottom-6 -right-4 grid h-20 w-20 place-items-center rounded-3xl bg-brand-500 text-white shadow-2xl shadow-brand-500/40"><svg class="h-9 w-9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></span>
+    </div>
+    <div>
+      <span class="font-display text-sm font-bold tracking-widest text-brand-400 reveal">05 / 06</span>
+      <h2 class="reveal delay-1 mt-3 text-4xl font-extrabold md:text-5xl">ACM Panel Systems</h2>
+      <p class="reveal delay-2 mt-5 text-lg leading-relaxed text-steel-300">Aluminum composite metal panel facades that give commercial buildings a clean, modern finish with weather-tight performance.</p>
+      <ul class="reveal delay-3 mt-7 grid gap-3 text-steel-200 sm:grid-cols-2"><li class="flex items-center gap-3"><span class="grid h-6 w-6 place-items-center rounded-full bg-brand-500/20 text-brand-300"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Facade design</li><li class="flex items-center gap-3"><span class="grid h-6 w-6 place-items-center rounded-full bg-brand-500/20 text-brand-300"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Weather-tight install</li><li class="flex items-center gap-3"><span class="grid h-6 w-6 place-items-center rounded-full bg-brand-500/20 text-brand-300"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Exterior wall leak testing</li><li class="flex items-center gap-3"><span class="grid h-6 w-6 place-items-center rounded-full bg-brand-500/20 text-brand-300"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Retrofit projects</li></ul>
+      <div class="reveal delay-4 mt-9 flex flex-wrap gap-3">
+        <a href="appointment.html?service=ACM+Panel+Systems" class="btn-primary"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg> Book Inspection</a>
+        <a href="tel:+12543744477" class="btn-ghost"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5a2 2 0 0 1 2-2h3.3a1 1 0 0 1 .95.68l1.5 4.5a1 1 0 0 1-.5 1.21l-2.26 1.13a11 11 0 0 0 5.52 5.52l1.13-2.26a1 1 0 0 1 1.21-.5l4.5 1.5a1 1 0 0 1 .68.95V19a2 2 0 0 1-2 2h-1C9.72 21 3 14.28 3 6V5z"/></svg> Talk to an estimator</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="emergency" class="scroll-mt-28 py-20 bg-ink-900">
+  <div class="container-x grid items-center gap-14 lg:grid-cols-2">
+    <div class="reveal from-right lg:order-2 group relative">
+      <div class="absolute -inset-3 rounded-[2.2rem] bg-gradient-to-br from-brand-500/40 to-transparent opacity-0 blur-xl transition duration-700 group-hover:opacity-100"></div>
+      <img src="https://www.clarkroofingtx.com/wp-content/uploads/clark-videos-042020-spring-storms.jpg" alt="Emergency Roof Repair" class="relative aspect-[4/3] w-full rounded-[2rem] object-cover" loading="lazy">
+      <span class="absolute -bottom-6 -left-4 grid h-20 w-20 place-items-center rounded-3xl bg-brand-500 text-white shadow-2xl shadow-brand-500/40"><svg class="h-9 w-9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></span>
+    </div>
+    <div>
+      <span class="font-display text-sm font-bold tracking-widest text-brand-400 reveal">06 / 06</span>
+      <h2 class="reveal delay-1 mt-3 text-4xl font-extrabold md:text-5xl">Emergency Roof Repair</h2>
+      <p class="reveal delay-2 mt-5 text-lg leading-relaxed text-steel-300">Storm hit? Our 24-hour line connects you to a crew fast for tarping, leak stops and damage documentation for your insurer.</p>
+      <ul class="reveal delay-3 mt-7 grid gap-3 text-steel-200 sm:grid-cols-2"><li class="flex items-center gap-3"><span class="grid h-6 w-6 place-items-center rounded-full bg-brand-500/20 text-brand-300"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>24/7 response</li><li class="flex items-center gap-3"><span class="grid h-6 w-6 place-items-center rounded-full bg-brand-500/20 text-brand-300"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Leak containment</li><li class="flex items-center gap-3"><span class="grid h-6 w-6 place-items-center rounded-full bg-brand-500/20 text-brand-300"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Storm tarping</li><li class="flex items-center gap-3"><span class="grid h-6 w-6 place-items-center rounded-full bg-brand-500/20 text-brand-300"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Insurance documentation</li></ul>
+      <div class="reveal delay-4 mt-9 flex flex-wrap gap-3">
+        <a href="appointment.html?service=Emergency+Roof+Repair" class="btn-primary"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg> Book Inspection</a>
+        <a href="tel:+12543744477" class="btn-ghost"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5a2 2 0 0 1 2-2h3.3a1 1 0 0 1 .95.68l1.5 4.5a1 1 0 0 1-.5 1.21l-2.26 1.13a11 11 0 0 0 5.52 5.52l1.13-2.26a1 1 0 0 1 1.21-.5l4.5 1.5a1 1 0 0 1 .68.95V19a2 2 0 0 1-2 2h-1C9.72 21 3 14.28 3 6V5z"/></svg> Talk to an estimator</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="py-28">
+  <div class="container-x grid gap-14 lg:grid-cols-[1fr_1.3fr]">
+    <div><span class="eyebrow reveal">FAQ</span><h2 class="reveal delay-1 mt-5 text-4xl font-extrabold md:text-5xl">Questions, answered.</h2><p class="reveal delay-2 mt-4 text-steel-300">Still unsure? Call us — a real person answers.</p>
+      <a href="tel:+12543744477" class="btn-primary reveal delay-3 mt-8"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5a2 2 0 0 1 2-2h3.3a1 1 0 0 1 .95.68l1.5 4.5a1 1 0 0 1-.5 1.21l-2.26 1.13a11 11 0 0 0 5.52 5.52l1.13-2.26a1 1 0 0 1 1.21-.5l4.5 1.5a1 1 0 0 1 .68.95V19a2 2 0 0 1-2 2h-1C9.72 21 3 14.28 3 6V5z"/></svg> (254) 374-4477</a></div>
+    <div class="space-y-4"><div class="reveal glass overflow-hidden rounded-2xl">
+  <button data-acc class="flex w-full items-center justify-between gap-4 px-6 py-5 text-left font-semibold text-white">Is the roof inspection really free?<span class="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-white/10"><svg class="h-4 w-4 transition duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button>
+  <div class="max-h-0 overflow-hidden transition-all duration-500" style="max-height:0px"><p class="px-6 pb-6 text-steel-300">Yes. We'll inspect your roof, document any damage with photos, and give you an honest assessment with no obligation.</p></div>
+</div><div class="reveal glass overflow-hidden rounded-2xl">
+  <button data-acc class="flex w-full items-center justify-between gap-4 px-6 py-5 text-left font-semibold text-white">Do you help with insurance claims?<span class="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-white/10"><svg class="h-4 w-4 transition duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button>
+  <div class="max-h-0 overflow-hidden transition-all duration-500" style="max-height:0px"><p class="px-6 pb-6 text-steel-300">Absolutely. Our team regularly meets with insurance adjusters and documents storm and hail damage so your claim is complete.</p></div>
+</div><div class="reveal glass overflow-hidden rounded-2xl">
+  <button data-acc class="flex w-full items-center justify-between gap-4 px-6 py-5 text-left font-semibold text-white">How long does a residential replacement take?<span class="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-white/10"><svg class="h-4 w-4 transition duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button>
+  <div class="max-h-0 overflow-hidden transition-all duration-500" style="max-height:0px"><p class="px-6 pb-6 text-steel-300">Most homes are completed in one to two days, weather permitting — and we clean up thoroughly before we leave.</p></div>
+</div><div class="reveal glass overflow-hidden rounded-2xl">
+  <button data-acc class="flex w-full items-center justify-between gap-4 px-6 py-5 text-left font-semibold text-white">What areas do you serve?<span class="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-white/10"><svg class="h-4 w-4 transition duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button>
+  <div class="max-h-0 overflow-hidden transition-all duration-500" style="max-height:0px"><p class="px-6 pb-6 text-steel-300">We're based in Waco and serve Austin, Dallas, Temple, McLennan and Bosque counties and the greater Central Texas region.</p></div>
+</div><div class="reveal glass overflow-hidden rounded-2xl">
+  <button data-acc class="flex w-full items-center justify-between gap-4 px-6 py-5 text-left font-semibold text-white">Do you offer emergency service?<span class="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-white/10"><svg class="h-4 w-4 transition duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button>
+  <div class="max-h-0 overflow-hidden transition-all duration-500" style="max-height:0px"><p class="px-6 pb-6 text-steel-300">Yes — our 24-hour line at (254) 374-4477 is staffed for storm and leak emergencies.</p></div>
+</div></div>
+  </div>
+</section>
+
+<section class="relative overflow-hidden py-28">
+  <img src="https://www.clarkroofingtx.com/wp-content/uploads/clark-roofing-residential-slider-00006.jpg" alt="" class="absolute inset-0 h-full w-full object-cover" loading="lazy">
+  <div class="absolute inset-0 bg-gradient-to-r from-brand-700/95 via-brand-600/90 to-ink-950/90"></div>
+  <div class="container-x relative grid items-center gap-10 lg:grid-cols-[1.3fr_1fr]">
+    <div class="reveal from-left">
+      <h2 class="text-4xl font-extrabold leading-tight md:text-6xl">Your free roof inspection is one click away.</h2>
+      <p class="mt-5 max-w-xl text-lg text-white/85">Pick a time, tell us about your property, and a Clark Roofing estimator will be on your roof with a drone, infrared and a detailed proposal.</p>
+    </div>
+    <div class="reveal from-right flex flex-col gap-4 rounded-3xl bg-ink-950/60 p-8 backdrop-blur-xl">
+      <a href="appointment.html" class="btn bg-white py-5 text-base text-ink-950 hover:-translate-y-0.5"><svg class="h-5 w-5 text-brand-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg> Schedule My Appointment <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+      <a href="tel:+12543744477" class="btn border border-white/30 py-5 text-base text-white hover:bg-white/10">
+        <span class="relative grid h-8 w-8 place-items-center"><span class="absolute inset-0 animate-pulsering rounded-full bg-white/40"></span><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5a2 2 0 0 1 2-2h3.3a1 1 0 0 1 .95.68l1.5 4.5a1 1 0 0 1-.5 1.21l-2.26 1.13a11 11 0 0 0 5.52 5.52l1.13-2.26a1 1 0 0 1 1.21-.5l4.5 1.5a1 1 0 0 1 .68.95V19a2 2 0 0 1-2 2h-1C9.72 21 3 14.28 3 6V5z"/></svg></span> 24/7 Emergency · (254) 374-4477</a>
+      <p class="text-center text-xs text-white/70">Text line: (254) 400-9877 · Mon–Fri 8am–5pm office</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- Floating appointment -->
+<a href="appointment.html" class=" group fixed bottom-6 right-6 z-40 hidden items-center gap-3 rounded-full bg-brand-500 py-3 pl-3 pr-6 text-sm font-semibold text-white shadow-2xl shadow-brand-500/40 transition hover:-translate-y-1 md:flex">
+  <span class="relative grid h-10 w-10 place-items-center rounded-full bg-white/20">
+    <span class="absolute inset-0 animate-pulsering rounded-full bg-white/40"></span><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg></span>
+  Schedule Appointment
+</a>
+<!-- Mobile action bar -->
+<div class="fixed inset-x-0 bottom-0 z-40 grid grid-cols-2 border-t border-white/10 bg-ink-950/95 backdrop-blur md:hidden">
+  <a href="tel:+12543744477" class="flex items-center justify-center gap-2 py-4 text-sm font-semibold text-white"><svg class="h-4 w-4 text-brand-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5a2 2 0 0 1 2-2h3.3a1 1 0 0 1 .95.68l1.5 4.5a1 1 0 0 1-.5 1.21l-2.26 1.13a11 11 0 0 0 5.52 5.52l1.13-2.26a1 1 0 0 1 1.21-.5l4.5 1.5a1 1 0 0 1 .68.95V19a2 2 0 0 1-2 2h-1C9.72 21 3 14.28 3 6V5z"/></svg> Call Now</a>
+  <a href="appointment.html" class="flex items-center justify-center gap-2 bg-brand-500 py-4 text-sm font-semibold text-white"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg> Book Inspection</a>
+</div>
+
+<footer class="relative overflow-hidden border-t border-white/10 bg-ink-950 pb-24 pt-20 md:pb-10">
+  <div class="pointer-events-none absolute -top-40 left-1/2 h-80 w-[60rem] -translate-x-1/2 rounded-full bg-brand-500/10 blur-3xl"></div>
+  <div class="container-x relative">
+    <div class="glass reveal mb-16 flex flex-col items-center justify-between gap-6 rounded-3xl p-8 md:flex-row md:p-10">
+      <div>
+        <h3 class="text-2xl font-bold md:text-3xl">Storm damage? Leak? <span class="text-gradient">We answer 24/7.</span></h3>
+        <p class="mt-2 text-steel-300">Free roof inspections across Waco, Austin, Dallas &amp; Central Texas.</p>
+      </div>
+      <div class="flex flex-wrap gap-3">
+        <a href="appointment.html" class="btn-primary"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg> Book Appointment</a>
+        <a href="tel:+12543744477" class="btn-ghost"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5a2 2 0 0 1 2-2h3.3a1 1 0 0 1 .95.68l1.5 4.5a1 1 0 0 1-.5 1.21l-2.26 1.13a11 11 0 0 0 5.52 5.52l1.13-2.26a1 1 0 0 1 1.21-.5l4.5 1.5a1 1 0 0 1 .68.95V19a2 2 0 0 1-2 2h-1C9.72 21 3 14.28 3 6V5z"/></svg> (254) 374-4477</a>
+      </div>
+    </div>
+    <div class="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
+      <div>
+        <img src="https://www.clarkroofingtx.com/wp-content/uploads/clark-roofing-logo-x2-white.png" alt="Clark Roofing" class="h-12 w-auto">
+        <p class="mt-5 text-sm leading-relaxed text-steel-400">Your Texas roofing company since 1987. Commercial, residential, coatings &amp; metal buildings — licensed, bonded and fully insured.</p>
+        <p class="mt-4 text-xs text-steel-400">License # ROOF9863795</p>
+      </div>
+      <div>
+        <h4 class="mb-5 text-sm font-semibold uppercase tracking-widest text-white">Company</h4>
+        <ul class="space-y-3 text-sm">
+          <li><a class="hover:text-brand-400" href="about.html">About Clark Roofing</a></li>
+          <li><a class="hover:text-brand-400" href="projects.html">Completed Projects</a></li>
+          <li><a class="hover:text-brand-400" href="appointment.html">Free Inspection</a></li>
+          <li><a class="hover:text-brand-400" href="contact.html">Contact Us</a></li>
+          <li><a class="hover:text-brand-400" href="https://www.clarkroofingtx.com/wp-content/uploads/ClarkApplication04142023.pdf" target="_blank" rel="noopener">Employment Application</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="mb-5 text-sm font-semibold uppercase tracking-widest text-white">Services</h4>
+        <ul class="space-y-3 text-sm">
+          <li><a class="hover:text-brand-400" href="services.html#commercial">Commercial Roofing</a></li>
+          <li><a class="hover:text-brand-400" href="services.html#residential">Residential Roofing</a></li>
+          <li><a class="hover:text-brand-400" href="services.html#coatings">Silicone Roof Coatings</a></li>
+          <li><a class="hover:text-brand-400" href="services.html#metal">Metal Buildings</a></li>
+          <li><a class="hover:text-brand-400" href="services.html#acm">ACM Panel Systems</a></li>
+          <li><a class="hover:text-brand-400" href="services.html#emergency">Emergency Repair</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="mb-5 text-sm font-semibold uppercase tracking-widest text-white">Get in touch</h4>
+        <ul class="space-y-4 text-sm">
+          <li class="flex gap-3"><svg class="h-5 w-5 shrink-0 text-brand-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg> 221 Cotton Drive<br>Waco, TX 76712</li>
+          <li><a href="tel:+12543744477" class="flex gap-3 hover:text-white"><svg class="h-5 w-5 text-brand-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5a2 2 0 0 1 2-2h3.3a1 1 0 0 1 .95.68l1.5 4.5a1 1 0 0 1-.5 1.21l-2.26 1.13a11 11 0 0 0 5.52 5.52l1.13-2.26a1 1 0 0 1 1.21-.5l4.5 1.5a1 1 0 0 1 .68.95V19a2 2 0 0 1-2 2h-1C9.72 21 3 14.28 3 6V5z"/></svg> (254) 374-4477</a></li>
+          <li><a href="mailto:info@clarkroofingtx.com" class="flex gap-3 hover:text-white"><svg class="h-5 w-5 text-brand-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg> info@clarkroofingtx.com</a></li>
+          <li class="flex gap-3"><svg class="h-5 w-5 text-brand-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Mon–Fri 8am–5pm</li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-16 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 text-xs text-steel-400 md:flex-row">
+      <p>© <span data-year></span> Clark Roofing. All rights reserved.</p>
+      <p>Serving Waco · Austin · Dallas · Temple · Central Texas</p>
+    </div>
+  </div>
+</footer>
+<script src="src/main.js"></script>
+<script src="src/chatbot/site-content.js"></script>
+<script src="src/chatbot/config.js"></script>
+<script src="src/chatbot/engine.js"></script>
+<script src="src/chatbot/ui.js"></script>
+</body>
+</html>
