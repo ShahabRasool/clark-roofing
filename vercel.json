@@ -1,0 +1,4 @@
+{
+  "buildCommand": "npm run build && rm -rf public && mkdir public && cp *.html public/ && cp -r src public/",
+  "outputDirectory": "public"
+}
